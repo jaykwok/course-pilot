@@ -1,0 +1,42 @@
+# Editor and local tooling
+.vscode/
+.claude/
+.agents/
+.codex/
+.idea/
+docs/
+.DS_Store
+Thumbs.db
+
+# Local secrets
+.env
+.env.*
+.npmrc
+*.pem
+*.key
+*.p12
+*.pfx
+cookies*.json
+credentials.json
+storage_state*.json
+auth_state*.json
+*.har
+*.sqlite
+*.sqlite-shm
+*.sqlite-wal
+
+# Runtime data (queues, cookies, logs, reference materials)
+data/
+
+# Runtime logs and temporary probe files
+/logs/
+/*.log
+tmp_*
+*_probe.txt
+# Build artifacts and dependencies
+build/
+dist/
+node_modules/
+
+# Local capture / reverse-engineering experiments (do not upload)
+tools/capture/

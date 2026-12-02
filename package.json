@@ -1,0 +1,37 @@
+{
+  "name": "course-pilot",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24.22.0"
+  },
+  "scripts": {
+    "prestart": "node tools/clean.ts && tsc && node dist/tools/copy-assets.js",
+    "start": "node dist/src/main.js",
+    "console": "node dist/src/main.js",
+    "check": "tsc --noEmit",
+    "build": "node tools/clean.ts && tsc && node dist/tools/copy-assets.js",
+    "build:release": "npm run build && node tools/build-release.ts",
+    "smoke:release": "node tools/smoke-release.ts",
+    "test": "node --test --test-concurrency=1 test/*.test.ts",
+    "test:browser": "node --test --test-concurrency=1 test/browser/*.test.ts",
+    "check-startup": "node src/main.ts --check-startup",
+    "state": "node tools/state.ts"
+  },
+  "dependencies": {
+    "openai": "^6.0.0",
+    "stealthcdp": "0.1.2",
+    "ws": "^8.18.0"
+  },
+  "devDependencies": {
+    "@types/node": "^24.0.0",
+    "@types/ws": "^8.18.0",
+    "devtools-protocol": "0.0.1718299",
+    "esbuild": "^0.28.2",
+    "postject": "^1.0.0-alpha.6",
+    "prettier": "3.9.10",
+    "resedit": "^3.1.1",
+    "typescript": "^5.9.0"
+  }
+}
